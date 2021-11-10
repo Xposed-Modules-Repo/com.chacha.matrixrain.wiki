@@ -22,7 +22,7 @@ If you want to help me or suggest me some ideas you can send mail
 
 Mail : jck0day@gmail.com
 
-My other module :
+My other modules :
 
 [Samsung Music Customiser](https://forum.xda-developers.com/t/xposed-lsposed-samsung-music-customiser-change-app-colors.4076893/)
 
@@ -30,7 +30,7 @@ My other module :
 
 [Notigif](https://forum.xda-developers.com/t/xposed-lsposed-notigif-add-a-gif-to-notifications-panel.4165259/)
 
-## You can give me [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3YW496LXQZ5A&source=url) if you want to support all my free works. A big thanks if you give me this reward it's very sympathic :)
+## You can give me a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3YW496LXQZ5A&source=url) if you want to support all my free works. A big thanks if you give me this reward it's very sympathic :)
 
 Thank you for reading this, don't forget to press thanks on my XDA page ^_^
 PS : I'm french, so I try to speak english I hope your eyes still lives and that there are not too mistakes.
